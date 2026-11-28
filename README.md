@@ -99,7 +99,7 @@ Visuals cross-filter each other through **edited interactions** (filter instead 
 ## Screenshots
 | Overview | Data Model |
 |---|---|
-| ![Overview](screenshots/dashboard-overview.png) | ![Model](screenshots/data-model.png) |
+| ![Overview](screenshots/ToolTip_Day_Hour.png) | ![Model](screenshots/data-model.png) |
 
 | DAX Measures | Power Query Steps |
 |---|---|
