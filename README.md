@@ -103,7 +103,7 @@ Visuals cross-filter each other through **edited interactions** (filter instead 
 
 | DAX Measures | |
 |---|---|
-| ![DAX](screenshots/DAX Measure.png) |  |
+| ![DAX](screenshots/dax-measures.png) |  |
 
 ## Repository Structure
 ```
