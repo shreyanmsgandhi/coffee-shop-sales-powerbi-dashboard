@@ -101,9 +101,9 @@ Visuals cross-filter each other through **edited interactions** (filter instead 
 |---|---|
 | ![Overview](screenshots/dashboard-overview.png) | ![Model](screenshots/data-model.png) |
 
-| DAX Measures | Power Query Steps |
+| DAX Measures | |
 |---|---|
-| ![DAX](screenshots/dax-measures.png) | ![PQ](screenshots/power-query.png) |
+| ![DAX](screenshots/DAX Measure.png) |  |
 
 ## Repository Structure
 ```
